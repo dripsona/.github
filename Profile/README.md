@@ -1,17 +1,12 @@
-# mycrux
+<h1 align="center"><strong>mycrux.</strong></h1>
+<p align="center">fashion, rebuilt on trust.</p>
 
-**Curated fashion commerce built around trust — not catalog size or price wars.**
+mycrux is a fashion-tech marketplace where trust is the product, not just a feature.
 
-- **Trust-first marketplace:** **Crux Score** (system-generated seller trust), **Verified Batch** (physical quality gate), and enforcement that makes bad behaviour expensive — not reviews alone.
-- **Products:** **Symmety** (fit, 3D body model, virtual try-on), **Cruxy** (buyer assistant + seller AI ops), **Crux Creds** (in-marketplace credits) — aimed at cutting returns and fraud at the root.
-- **Brand:** Always lowercase **mycrux**; monochrome, selective, premium; never "Made in Cloth."
+We build infrastructure that makes online fashion buying and selling fundamentally honest — from 3D body modelling and virtual try-on to continuous seller trust scoring and AI-powered operations.
 
-**Website:** [mycrux.in](https://mycrux.in) · **Genesis phase:** invite-first launch, curated catalog, validating discovery → purchase → trust before open scale.
+**Stack:** Go · Rust · TypeScript · Kotlin · Next.js  
+**Location:** India  
+**Website:** [mycrux.in](https://mycrux.in)
 
-**Stack:** Go · Rust · TypeScript · Kotlin · Next.js — [full stack & architecture](ORG_DEEP_DIVE.md#6-technology-stack).
-
-**More:** [Full organisation & product brief](ORG_DEEP_DIVE.md) · For roles and contact, use the site.
-
----
-
-*GSTIN active · Udyam MSME · India (Visakhapatnam · Hyderabad)*
+<sub>© mycrux. All rights reserved.</sub>
