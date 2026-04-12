@@ -1,5 +1,5 @@
 <h1 align="center"><strong>mycrux.</strong></h1>
-<p align="center">fashion, rebuilt on trust.</p>
+<h4 align="center"><strong> fashion, rebuilt on trust.</strong></h4>
 
 mycrux is a fashion-tech marketplace where trust is the product, not just a feature.
 
