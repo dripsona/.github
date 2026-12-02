@@ -1,5 +1,5 @@
 <h1 align="center"><strong>mycrux.</strong></h1>
-<h4 align="center">An artificial intelligence company. Building intelligence for everyone.</h4>
+<h4 align="center">An artificial intelligence company. AI today. AGI next. Then superintelligence.</h4>
 
 Mycrux Group (Mycrux Private Limited, Visakhapatnam, India) builds its own AI and the products that run on it.
 
